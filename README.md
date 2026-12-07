@@ -20,27 +20,17 @@ Currently developing automated pipelines for **transition-state location** in en
 
 ## 🚀 Featured Projects
 
-### 🧬 [AI-Driven Closed-Loop Dyeing System  -  Bangladesh Textile Industry](https://github.com/skmainuddin745-spec/AI-Closed-Loop-Dyeing-Bangladesh)
-> *From factory floor to closed loop*  -  end-to-end applied ML pipeline processing 261,000+ enriched batch records from a real Bangladesh dyehouse, with an AI Recipe Optimizer (XGBoost/LightGBM) achieving < 10% MAPE on all 5 KPIs and beating the best-quartile human operator benchmark (P25), backed by a 95K-word systematic review of PLC-AI integration architecture.
+### 🧬 [AI-Driven Closed-Loop Dyeing System — Bangladesh Textile Industry (v12.8)](https://github.com/skmainuddin745-spec/AI-Closed-Loop-Dyeing-Bangladesh)
+> *From factory floor to cryptographically audited closed-loop intelligence* — end-to-end applied ML and forensic SCADA platform (Master™ v12.8) decoding **97,655 / 97,655 binary controller logs** (9.995 GB, 77.88M records, 100% log-for-log verified) and 88,040 production batches (33.27M kg) with monotone-physics GBDT recipe models (< 10% MAPE, beating the P25 human benchmark), a 28-view Trust Centre workbench, pre-registered Champion–Challenger model gating, a 46-step resumable hash-chained audit engine (11/11 cross-checks, 43/43 tests, **80.9/100** across 6 independent scoring rounds), and a 95K-word PLC-AI systematic review.
 
-**Keywords:** `XGBoost` `LightGBM` `OPC UA` `PLC` `Industrial AI` `Bangladesh Textile` `Closed-Loop Control` `Process Optimisation`
+**Keywords:** `XGBoost` `LightGBM` `SCADA Forensics` `OPC UA` `PLC` `Industrial AI` `Closed-Loop Control` `Hash-Chained Audit` `Bangladesh Textile`
 
 ---
 
 ### 🌐 [EconAgent Platform — Institutional Bloomberg-Grade Multi-Agent Intelligence](https://github.com/skmainuddin745-spec/EconAgent-Platform)
-> *Zero-hallucination quantitative economics meets live planetary logistics* — deterministic multi-agent corporate finance and macroeconomic simulation platform compiling **507 primary Damodaran valuation datasets** (NYU Stern) across **18 specialized autonomous agents**, coupled with **sub-meter optical satellite reconnaissance** (0.3m–0.5m GSD) and real-time **geospatial AIS maritime radar** tracking 45+ crude carriers across strategic planetary choke points.
->
-> **Core Innovations & Econometric Architecture:**
-> - **Zero-Hallucination Evidence Protocol:** Every financial parameter, valuation multiple, beta coefficient, and hurdle rate carries an immutable byte-level `EvidenceCitation` (SHA-256 hash, byte offset, row count, target column) compiled strictly from raw primary workbooks — mathematically eradicating LLM parametric drift and numeric hallucinations.
-> - **Causal Commodity-to-DCF Transmission Engine:** Formulates a direct mathematical transmission mechanism translating maritime transit delays and dwell times ($\tau_{\text{transit}}$) across the Strait of Hormuz (20.8 Mbd) and Bab el-Mandeb (8.8 Mbd) into freight demurrage surcharges ($C_{\text{demurrage}}$), downstream feedstock cost inflation ($\Delta \text{COGS}$), corporate EBITDA margin compression, and terminal DCF enterprise value re-ratings.
-> - **Flagship Tripartite Satellite Ground-Truth Verification Suite (Views A, B, C):**
->   - **View A (Strait of Hormuz Chokepoint & Telemetry HUD):** Real-time multi-spectral optical satellite reconnaissance ($26.40^\circ\text{N}, 56.20^\circ\text{E}$, 20.8 Mbd transit flow) with live AIS vessel mouseover hover (ULCC `SEAWAYS CATALONIA`, DWT 318,000 MT, draft 21.2m at 11.4 kn @ 066°) and interactive operational action dropdown HUD exposing IMO vessel registry, historical port calls, AHOY charter fixtures (\$48,500/day), and raw NMEA 0183 telemetry streams.
->   - **View B (Ras Tanura / Hormuz Oil Export Terminal):** Zoom 16 sub-meter optical verification ($26.64^\circ\text{N}, 50.16^\circ\text{E}$) resolving 33M+ bbl cylindrical storage tanks, floating-roof liquid fill levels via differential solar shadow geometry ($h = H - L_{\text{shadow}} / \tan \theta$), and deepwater SPM loading berths against reported transponders.
->   - **View C (Manhattan 400 Broadway Financial Centroid):** Zoom 18 sub-meter street-level optical verification ($40.72^\circ\text{N}, -74.00^\circ\text{W}$) resolving physical commercial banking infrastructure, FDIC-insured branch density, and sovereign deposit centroids ($500M+ to $4,700M+) to eliminate dark-fleet and synthetic data spoofing.
-> - **Institutional Bloomberg-Grade Terminal Client:** Interactive local terminal environment featuring command-line `<GO>` execution syntax, function keys `[F1-F12]`, real-time macro sensitivity simulator ($T+0$ to $T+10Y$), SOIC 310-Point Scorecard compounder ranking, and Stan Weinstein 4-Stage market cycle screening.
-> - **Cryptographic Verification Audit:** **98.8% verification pass rate** (248 PASS / 3 WARN / 0 FAIL across 251 metrics audited against macroeconomic bounding boxes), cryptographically sealed with signature `b0dce941e1d0e88e56b7f3a2f2eb0fb9a17153e042e89172d579f317562c978f`.
+> *Zero-hallucination quantitative economics meets live planetary logistics* — deterministic multi-agent corporate finance platform compiling **507 Damodaran valuation datasets** across **18 autonomous agents** with byte-level SHA-256 `EvidenceCitation` provenance, causally linking Strait of Hormuz (20.8 Mbd) and Bab el-Mandeb (8.8 Mbd) maritime AIS disruptions to corporate EBITDA margins and DCF valuations. Cross-verified via a tripartite sub-meter optical satellite suite (Views A–C: Hormuz live AIS hover & dropdown HUD, Ras Tanura floating-roof tank shadow geometry, and Manhattan 400 Broadway banking centroids), delivered as an interactive Bloomberg-grade terminal (`<GO>`, `[F1-F12]`, SOIC 310-Point Scorecard, Weinstein stages) with a **98.8% cryptographic audit pass rate** (248 PASS / 3 WARN / 0 FAIL).
 
-**Keywords:** `Multi-Agent Systems` `Quantitative Finance` `Damodaran Valuation` `Macroeconomics` `Bloomberg Terminal` `Geospatial AIS` `Sub-Meter Satellite` `DCF Simulator` `SOIC Framework` `Cryptographic Verification`
+**Keywords:** `Multi-Agent Systems` `Quantitative Finance` `Damodaran Valuation` `Bloomberg Terminal` `Geospatial AIS` `Sub-Meter Satellite` `DCF Simulator` `SOIC Framework`
 
 ---
 
