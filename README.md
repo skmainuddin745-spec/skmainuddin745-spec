@@ -113,4 +113,4 @@ Currently developing automated pipelines for **transition-state location** in en
 
 ---
 
-*Open to research collaborations, industrial AI consulting, and postdoctoral opportunities in computational chemistry and AI-driven process optimisation.*
+*Open to research collaborations, industrial AI consulting, and PhD opportunities in computational chemistry and AI-driven process optimisation.*
