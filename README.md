@@ -34,6 +34,13 @@ Currently developing automated pipelines for **transition-state location** in en
 
 ---
 
+### 🧬 [Human Body — Multiscale Biophysics & Atomic Physiology Simulator (1.75 m → 2.35 Å)](https://github.com/skmainuddin745-spec/Human-Body-Multiscale-Biophysics) · [▶️ Live Web Demo](https://skmainuddin745-spec.github.io/Human-Body-Multiscale-Biophysics/)
+> *Ten orders of magnitude, zero cartoon approximations* — real-time WebGL2 analytical sphere-impostor biophysics platform spanning **58 self-checked 3D scenes**, **931 dissectable human anatomical structures** across 14 organ systems, true physiological macromolecular crowding (cytosol `320 g/L`, erythrocyte haemoglobin `330 g/L`, `5 nm` RBC spectrin-bilayer membrane with `254,965` spheres, cholinergic synapse at `~10,000 receptors/µm²`), and **18 experimental RCSB PDB crystal/cryo-EM structures (`89,567` heavy atoms quantized to `0.01 Å`, including `4EY7` AChE, `2DN1`/`2DN2` Hb, `1KX5` nucleosome, `5KXI` nAChR, `7USW` TMC1, `1K4C` KcsA, `1CGD` collagen)** — coupled live to whole-body circulation, gas exchange, renal/metabolic physiology, **21 licensed drugs** (7 interactions), **13 toxicological agents**, **50 HGNC pharmacogenomics genes** (`CYP2D6` PM/NM/UM clearance & `0.75` allometry), **26 national clinical reference cohorts**, and Monte Carlo virtual clinical trials (`4/4` automated audit harnesses passing).
+
+**Keywords:** `Multiscale Biophysics` `Structural Biology` `RCSB PDB` `Macromolecular Crowding` `Clinical PK/PD` `Pharmacogenomics` `Toxicology` `WebGL2` `Three.js` `Whole-Body Physiology`
+
+---
+
 ### ⚛️ [SARS-CoV-2 Mpro Acylation TS  -  QM/MM Pipeline](https://github.com/skmainuddin745-spec/Mpro-Acylation-Transition-State)
 > *Automated quantum-classical pipeline that refused to climb the wrong mountain*  -  a hard geometry **GATE** blocks physically impossible H-transfer poses before any scan launches, then locates the true covalent acylation TS of the COVID-19 drug target at PBE/DZVP accuracy across 4 chained GROMACS + CP2K QM/MM stages.
 
