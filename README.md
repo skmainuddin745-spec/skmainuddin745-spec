@@ -55,8 +55,8 @@ Currently developing automated pipelines for **transition-state location** in en
 
 ---
 
-### 🔗 [Polyethylene Glycol (PEG-400/600/2000) Polymer MD  -  Urea Co-solute, Water & Gas-Phase Conformational Analysis](https://github.com/skmainuddin745-spec/PEG-Polymer-MD-Analysis) · [🎬 Video Demo](https://www.youtube.com/watch?v=q5HedpXsquE)
-> *Three molecular weights, two environments, one question: what controls chain collapse?*  -  systematic GROMACS + VMD atomistic MD comparing PEG-400, PEG-600, and PEG-2000 in SPC/E water and gas-phase vacuum with urea co-solute, tracking radius of gyration convergence and frame-wise density to resolve how solvation environment governs the nanocarrier surface coating that controls in vivo protein-corona formation.
+### 🔗 [Polyethylene Glycol (PEG-400/600/2000) Polymer MD  -  Urea Co-solute, Water & Gas-Phase Conformational Analysis](https://github.com/skmainuddin745-spec/PEG-Polymer-MD-Analysis) · [📄 *Langmuir* (Dec 2026)](https://doi.org/10.1021/acs.langmuir.6c04954) · [🎬 Video Demo](https://www.youtube.com/watch?v=q5HedpXsquE)
+> *Accepted in **Langmuir** (ACS, December 2026 · DOI: [`10.1021/acs.langmuir.6c04954`](https://doi.org/10.1021/acs.langmuir.6c04954))* — systematic GROMACS/Desmond + VMD atomistic MD comparing PEG-400, PEG-600, and PEG-2000 with urea co-solute, tracking hydrogen-bond networks, radial distribution functions, radius of gyration convergence, and frame-wise density validated against FT-IR, ¹H NMR, DSC, and SEM.
 
 **Keywords:** `GROMACS` `VMD` `Polyethylene Glycol` `Polymer Physics` `Radius of Gyration` `Nanocarrier` `Biomaterials` `Urea Co-solute`
 
