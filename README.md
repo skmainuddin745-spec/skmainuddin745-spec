@@ -20,21 +20,21 @@ Currently developing automated pipelines for **transition-state location** in en
 
 ## 🚀 Featured Projects
 
-### 🧬 [AI-Driven Closed-Loop Dyeing System — Bangladesh Textile Industry (v12.8)](https://github.com/skmainuddin745-spec/AI-Closed-Loop-Dyeing-Bangladesh) · [▶️ Live Web Demo](https://skmainuddin745-spec.github.io/AI-Closed-Loop-Dyeing-Bangladesh/)
+### 🧬 [AI-Driven Closed-Loop Dyeing System — Bangladesh Textile Industry (v12.8)](https://github.com/skmainuddin745-spec/AI-Closed-Loop-Dyeing-Bangladesh) · [▶️ Restricted Preview Demo](https://skmainuddin745-spec.github.io/AI-Closed-Loop-Dyeing-Bangladesh/)
 > *From factory floor to cryptographically audited closed-loop intelligence* — end-to-end applied ML and forensic SCADA platform (Master™ v12.8) decoding **97,655 / 97,655 binary controller logs** (9.995 GB, 77.88M records, 100% log-for-log verified) and 88,040 production batches (33.27M kg) with monotone-physics GBDT recipe models (< 10% MAPE, beating the P25 human benchmark), a 28-view Trust Centre workbench, pre-registered Champion–Challenger model gating, a 46-step resumable hash-chained audit engine (11/11 cross-checks, 43/43 tests, **80.9/100** across 6 independent scoring rounds), and a 95K-word PLC-AI systematic review.
 
 **Keywords:** `XGBoost` `LightGBM` `SCADA Forensics` `OPC UA` `PLC` `Industrial AI` `Closed-Loop Control` `Hash-Chained Audit` `Bangladesh Textile`
 
 ---
 
-### 🌐 [EconAgent Platform — Institutional Bloomberg-Grade Multi-Agent Intelligence](https://github.com/skmainuddin745-spec/EconAgent-Platform) · [▶️ Live Web Demo](https://skmainuddin745-spec.github.io/EconAgent-Platform/)
+### 🌐 [EconAgent Platform — Institutional Bloomberg-Grade Multi-Agent Intelligence](https://github.com/skmainuddin745-spec/EconAgent-Platform) · [▶️ Restricted Preview Demo](https://skmainuddin745-spec.github.io/EconAgent-Platform/)
 > *Zero-hallucination quantitative economics meets live planetary logistics* — deterministic multi-agent corporate finance platform compiling **507 Damodaran valuation datasets** across **18 autonomous agents** with byte-level SHA-256 `EvidenceCitation` provenance, causally linking Strait of Hormuz (20.8 Mbd) and Bab el-Mandeb (8.8 Mbd) maritime AIS disruptions to corporate EBITDA margins and DCF valuations. Cross-verified via a tripartite sub-meter optical satellite suite (Views A–C: Hormuz live AIS hover & dropdown HUD, Ras Tanura floating-roof tank shadow geometry, and Manhattan 400 Broadway banking centroids), delivered as an interactive Bloomberg-grade terminal (`<GO>`, `[F1-F12]`, SOIC 310-Point Scorecard, Weinstein stages) with a **98.8% cryptographic audit pass rate** (248 PASS / 3 WARN / 0 FAIL).
 
 **Keywords:** `Multi-Agent Systems` `Quantitative Finance` `Damodaran Valuation` `Bloomberg Terminal` `Geospatial AIS` `Sub-Meter Satellite` `DCF Simulator` `SOIC Framework`
 
 ---
 
-### 🧬 [Human Body — Multiscale Biophysics & Atomic Physiology Simulator (1.75 m → 2.35 Å)](https://github.com/skmainuddin745-spec/Human-Body-Multiscale-Biophysics) · [▶️ Live Web Demo](https://skmainuddin745-spec.github.io/Human-Body-Multiscale-Biophysics/)
+### 🧬 [Human Body — Multiscale Biophysics & Atomic Physiology Simulator (1.75 m → 2.35 Å)](https://github.com/skmainuddin745-spec/Human-Body-Multiscale-Biophysics) · [▶️ Restricted Preview Demo](https://skmainuddin745-spec.github.io/Human-Body-Multiscale-Biophysics/)
 > *Ten orders of magnitude, zero cartoon approximations* — real-time WebGL2 analytical sphere-impostor biophysics platform spanning **58 self-checked 3D scenes**, **931 dissectable human anatomical structures** across 14 organ systems, true physiological macromolecular crowding (cytosol `320 g/L`, erythrocyte haemoglobin `330 g/L`, `5 nm` RBC spectrin-bilayer membrane with `254,965` spheres, cholinergic synapse at `~10,000 receptors/µm²`), and **18 experimental RCSB PDB crystal/cryo-EM structures (`89,567` heavy atoms quantized to `0.01 Å`, including `4EY7` AChE, `2DN1`/`2DN2` Hb, `1KX5` nucleosome, `5KXI` nAChR, `7USW` TMC1, `1K4C` KcsA, `1CGD` collagen)** — coupled live to whole-body circulation, gas exchange, renal/metabolic physiology, **21 licensed drugs** (7 interactions), **13 toxicological agents**, **50 HGNC pharmacogenomics genes** (`CYP2D6` PM/NM/UM clearance & `0.75` allometry), **26 national clinical reference cohorts**, and Monte Carlo virtual clinical trials (`4/4` automated audit harnesses passing).
 
 **Keywords:** `Multiscale Biophysics` `Structural Biology` `RCSB PDB` `Macromolecular Crowding` `Clinical PK/PD` `Pharmacogenomics` `Toxicology` `WebGL2` `Three.js` `Whole-Body Physiology`
@@ -97,7 +97,7 @@ Currently developing automated pipelines for **transition-state location** in en
 
 ---
 
-### 🏍️ [Passbound Sky — 3D Motorcycle & Wilderness Simulator (v1.4)](https://github.com/skmainuddin745-spec/Passbound-Sky) · [▶️ Live Web Demo](https://skmainuddin745-spec.github.io/Passbound-Sky/)
+### 🏍️ [Passbound Sky — 3D Motorcycle & Wilderness Simulator (v1.4)](https://github.com/skmainuddin745-spec/Passbound-Sky) · [▶️ Restricted Preview Demo](https://skmainuddin745-spec.github.io/Passbound-Sky/)
 > *Ride 13 of Earth's most iconic passes — then park anywhere and explore on foot, in water, on snow, and in the sky* — cross-platform Three.js/WebGL2 and offline Android simulator spanning **13 real-world mapped roads (378.1 km)** built from OpenStreetMap vectors, Copernicus WorldDEM-30 elevation tiles, and Sentinel-2 imagery (Rohtang Pass, Khardung La, Pangong Tso, Kalhatti Ghat, Upper Mustang, Stelvio, Furka, Trollstigen, Lake Natron, and 4 Amazon corridors). Features **25 motorcycles** with altitude-dependent engine physics, a 17-point procedural IK rider (walking, swimming, skiing, summit camping, jetpack flight), 100% synthesized Web Audio, biome-accurate wildlife hunts, 9 mechanical breakdowns with 10 interactive workshop repair lessons, 9-language UI, and a hardened offline Android WebView host across **64 custom ES modules**.
 
 **Keywords:** `Three.js` `WebGL2` `3D Physics` `Procedural Audio` `Inverse Kinematics` `Copernicus DEM` `OpenStreetMap` `Android WebView` `Offline-First`
