@@ -1,0 +1,4 @@
+# Standardized AI / ML Training & Automated Scraping Opt-Out Policy
+# Owner: SK Mainuddin (https://github.com/skmainuddin745-spec)
+User-Agent: *
+Disallow: /

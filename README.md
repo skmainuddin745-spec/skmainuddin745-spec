@@ -121,3 +121,5 @@ Currently developing automated pipelines for **transition-state location** in en
 ---
 
 *Open to research collaborations, industrial AI consulting, and PhD opportunities in computational chemistry and AI-driven process optimisation.*
+
+*All repositories are © 2026 SK Mainuddin (All Rights Reserved, EU DSM Art. 4(3) AI/TDM opt-out). Flagship systems operate on a **Public Showcase / Private Core** architecture — verified academic committees and employers may request private source review via `sk.mainuddin745@gmail.com`.*
