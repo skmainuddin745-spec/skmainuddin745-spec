@@ -97,8 +97,8 @@ Currently developing automated pipelines for **transition-state location** in en
 
 ---
 
-### 💻 [Molecular Dynamics Simulation Advanced Scripts](https://github.com/skmainuddin745-spec/Molecular-Dynamics-Simulation-Advanced-Scripts)
-> *Engine-agnostic precision at scale*  -  A robust collection of advanced molecular dynamics computational protocols and HPC simulation workflows converted to universal Python configurations. Features hierarchical multiple-timestep integration (up to 5 fs with SHAKE/LINCS equivalents), Particle-Mesh Ewald electrostatics, robust NVT/NPT thermodynamic ensembles (isotropic and anisotropic barostats), and systematic MM/PBSA binding free energy evaluation pipelines.
+### 💻 [Molecular Dynamics Simulation Advanced Scripts](https://github.com/skmainuddin745-spec/Molecular-Dynamics-Simulation-Advanced-Scripts) · [📄 *Chem. Eng. J. Adv.* (Dec 2026)](https://doi.org/10.1016/j.ceja.2026.101641)
+> *Engine-agnostic precision at scale — supporting our accepted **Chemical Engineering Journal Advances** (Elsevier, December 2026 · DOI: [`10.1016/j.ceja.2026.101641`](https://doi.org/10.1016/j.ceja.2026.101641)) study on atomistic MD and physics-informed reactive dye adsorption onto waste-cotton-derived PVA/TiO₂/cellulose biofilms.* Features hierarchical multiple-timestep integration (up to 5 fs with SHAKE/LINCS equivalents), Particle-Mesh Ewald electrostatics, robust NVT/NPT thermodynamic ensembles (isotropic and anisotropic barostats), and systematic MM/PBSA binding free energy evaluation pipelines.
 
 **Keywords:** `Molecular Dynamics` `Python` `GROMACS` `LAMMPS` `MM/PBSA` `Free Energy` `Simulation Analytics` `Structural Bioinformatics`
 
