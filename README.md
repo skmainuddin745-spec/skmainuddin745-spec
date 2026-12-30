@@ -48,7 +48,7 @@ Currently developing automated pipelines for **transition-state location** in en
 
 ---
 
-### 🧪 [Menthol:Thymol DES Transdermal Delivery  -  Ibuprofen & Acetaminophen Atomistic MD](https://github.com/skmainuddin745-spec/DES-Drug-Delivery-GROMACS)
+### 🧪 [Menthol:Thymol DES Transdermal Delivery  -  Ibuprofen & Acetaminophen Atomistic MD](https://github.com/skmainuddin745-spec/DES-Drug-Delivery-GROMACS) · [🎬 Video Demo](https://youtube.com/shorts/wAvwDCGNGTo)
 > *Designer solvent, molecular-scale verdict*  -  full CHARMM36/CGenFF atomistic MD of a Menthol:Thymol Deep Eutectic Solvent co-loaded with Ibuprofen and Acetaminophen, revealing that Menthol's OH···O hydrogen bonds preferentially solvate IBU while both drugs diffuse slower in DES than in pure water  -  consistent with enhanced transdermal retention and reduced systemic absorption.
 
 **Keywords:** `GROMACS` `CHARMM36` `CGenFF` `Deep Eutectic Solvent` `Transdermal Drug Delivery` `RDF` `Diffusion` `Molecular Dynamics`
