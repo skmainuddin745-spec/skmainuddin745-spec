@@ -90,6 +90,15 @@ Currently developing automated pipelines for **transition-state location** in en
 
 ---
 
+### 🏍️ [Passbound Sky — 3D Motorcycle & Wilderness Simulator (v1.4)](https://github.com/skmainuddin745-spec/Passbound-Sky)
+> *Ride 13 of Earth's most iconic passes — then park anywhere and explore on foot, in water, on snow, and in the sky* — cross-platform Three.js/WebGL2 and offline Android simulator spanning **13 real-world mapped roads (378.1 km)** built from OpenStreetMap vectors, Copernicus WorldDEM-30 elevation tiles, and Sentinel-2 imagery (Rohtang Pass, Khardung La, Pangong Tso, Kalhatti Ghat, Upper Mustang, Stelvio, Furka, Trollstigen, Lake Natron, and 4 Amazon corridors). Features **25 motorcycles** with altitude-dependent engine physics, a 17-point procedural IK rider (walking, swimming, skiing, summit camping, jetpack flight), 100% synthesized Web Audio, biome-accurate wildlife hunts, 9 mechanical breakdowns with 10 interactive workshop repair lessons, 9-language UI, and a hardened offline Android WebView host across **64 custom ES modules**.
+
+[![Passbound Sky Gameplay Showcase](https://raw.githubusercontent.com/skmainuddin745-spec/Passbound-Sky/main/docs/screenshots/passbound-sky-showcase.jpg)](https://github.com/skmainuddin745-spec/Passbound-Sky)
+
+**Keywords:** `Three.js` `WebGL2` `3D Physics` `Procedural Audio` `Inverse Kinematics` `Copernicus DEM` `OpenStreetMap` `Android WebView` `Offline-First`
+
+---
+
 ## 🛠️ Technical Skills
 
 | Domain | Tools & Technologies |
