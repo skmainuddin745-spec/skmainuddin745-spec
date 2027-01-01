@@ -14,7 +14,7 @@
 
 | # | Folder | Domain | Impressiveness | Source Drives |
 |---|--------|--------|---------------|---------------|
-| 00 | `00_AI-Closed-Loop-Dyeing-Bangladesh` | Industrial AI / Closed-Loop Control | 🌟🌟🌟🌟🌟 | F:\ |
+| 00 | `00_Intelligent-Dyeing-Recipe-Protocol-Bangladesh` | Industrial AI / Closed-Loop Control | 🌟🌟🌟🌟🌟 | F:\ |
 | 01 | `01_Mpro-Acylation-TS` | Computational Chemistry / Drug Discovery | 🌟🌟🌟🌟🌟 | C:\ |
 | 02 | `02_DES-Drug-Delivery-GROMACS` | Molecular Dynamics / Drug Delivery | 🌟🌟🌟🌟🌟 | C:\ |
 | 03 | `03_PEG-Polymer-MD-Analysis` | Polymer Physics / MD | 🌟🌟🌟🌟 | C:\ |
@@ -172,7 +172,7 @@ Thumbs.db
 1. **`01_Mpro-Acylation-TS`**  -  Cutting-edge COVID research, shows deep mechanistic understanding
 2. **`05_Odysseus-AI-Assistant`**  -  Shows advanced software engineering, AI/LLM competence
 3. **`02_DES-Drug-Delivery-GROMACS`**  -  Shows MD expertise in biomedical application
-4. **`00_AI-Closed-Loop-Dyeing-Bangladesh`**  -  Shows end-to-end industrial AI from data to deployment
+4. **`00_Intelligent-Dyeing-Recipe-Protocol-Bangladesh`**  -  Shows end-to-end industrial AI from data to deployment
 5. **`04_Intelligent-Dyeing-Process-Analytics`**  -  Shows rigorous statistical/data science skills
 6. **`08_CytMyo-Mobile-Proton-MD-Pesticides`**  -  Shows cross-disciplinary MS + MD expertise
 7. **`09_Hybrid-Quantum-Classical-CNN-Oral-Disease`**  -  Shows quantum ML frontier research
