@@ -18,7 +18,7 @@
 | 01 | `01_Mpro-Acylation-TS` | Computational Chemistry / Drug Discovery | 🌟🌟🌟🌟🌟 | C:\ |
 | 02 | `02_DES-Drug-Delivery-GROMACS` | Molecular Dynamics / Drug Delivery | 🌟🌟🌟🌟🌟 | C:\ |
 | 03 | `03_PEG-Polymer-MD-Analysis` | Polymer Physics / MD | 🌟🌟🌟🌟 | C:\ |
-| 04 | `04_Smart-Dyeing-Process-Analytics` | Data Science / Process Optimisation | 🌟🌟🌟🌟 | F:\ |
+| 04 | `04_Intelligent-Dyeing-Process-Analytics` | Data Science / Process Optimisation | 🌟🌟🌟🌟 | F:\ |
 | 05 | `05_Odysseus-AI-Assistant` | AI Engineering / LLM / Full-stack | 🌟🌟🌟🌟🌟 | E:\ |
 | 06 | `06_Data-Science-Portfolio` | Data Engineering / Python Algorithms | 🌟🌟🌟 | G:\ |
 | 07 | `07_CADD-Drug-Discovery` | CADD / Molecular Docking | 🌟🌟🌟🌟 | G:\ |
@@ -173,7 +173,7 @@ Thumbs.db
 2. **`05_Odysseus-AI-Assistant`**  -  Shows advanced software engineering, AI/LLM competence
 3. **`02_DES-Drug-Delivery-GROMACS`**  -  Shows MD expertise in biomedical application
 4. **`00_AI-Closed-Loop-Dyeing-Bangladesh`**  -  Shows end-to-end industrial AI from data to deployment
-5. **`04_Smart-Dyeing-Process-Analytics`**  -  Shows rigorous statistical/data science skills
+5. **`04_Intelligent-Dyeing-Process-Analytics`**  -  Shows rigorous statistical/data science skills
 6. **`08_CytMyo-Mobile-Proton-MD-Pesticides`**  -  Shows cross-disciplinary MS + MD expertise
 7. **`09_Hybrid-Quantum-Classical-CNN-Oral-Disease`**  -  Shows quantum ML frontier research
 8. **`07_CADD-Drug-Discovery`**  -  Shows breadth of computational drug discovery tools

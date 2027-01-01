@@ -69,7 +69,7 @@ Currently developing automated pipelines for **transition-state location** in en
 
 ---
 
-### 📐 [Intelligent Dyeing Process Analytics](https://github.com/skmainuddin745-spec/Smart-Dyeing-Process-Analytics)
+### 📐 [Intelligent Dyeing Process Analytics](https://github.com/skmainuddin745-spec/Intelligent-Dyeing-Process-Analytics)
 > *Factory-floor statistical science with zero trust in unverified numbers*  -  28/28 mathematical claims independently re-derived from raw production CSV, finding that shade drives salt dosing with Welch's F = 647.30 (p = 4×10⁻¹⁴³), K-Means blind-rediscovers the factory shade taxonomy at 78.24% accuracy, and H₂O₂ overdose is the single fastest ROI intervention point.
 
 **Keywords:** `Python` `SciPy` `scikit-learn` `Welch's ANOVA` `PCA` `K-Means` `Statistical Verification` `Industrial Process Optimisation`
