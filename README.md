@@ -104,6 +104,13 @@ Currently developing automated pipelines for **transition-state location** in en
 
 ---
 
+### 🌾 [KrishiOS v2.0 — Bangladesh Enterprise Smart AgriTech Farm OS](https://github.com/skmainuddin745-spec/KrishiOS-Smart-Agriculture-Bangladesh) · [▶️ Live Interactive Demo](https://skmainuddin745-spec.github.io/KrishiOS-Smart-Agriculture-Bangladesh/)
+> *Crop and aquaculture telemetry closed into one loop* — unified Farm OS for Bangladesh (Main Owner & Conceptualization: Atik / Md. Atiqur Rahman; Co-Contributors: Tinon · Turjo · SK Mainuddin; Technical Audit, Architecture Engineering & Documentation: SK Mainuddin). **15 Django 6 apps** and **14 React 19/TypeScript pages** combine ESP32/LoRaWAN MQTT with offline-first edge sync, multimodal disease vision fused with Open-Meteo/BMD climate priors, 10×10 UAV NDVI stress mapping, Scikit-Learn yield and DAM profit forecasting, BARC/SRDI fertilization, BRRI AWD (−15 cm) water and methane mitigation, DoF pond/shrimp-gher physics, and bKash/SSLCommerz QR-traced commerce across 3 BARC agro-ecological zones, in bilingual English / বাংলা. Verified by **11/11** end-to-end tests, **34/34** live endpoints and **14/14** CrossRef-checked DOIs.
+
+**Keywords:** `Django 6` `React 19` `IoT / LoRaWAN / MQTT` `Precision Agriculture` `Aquaculture` `UAV NDVI` `Scikit-Learn` `BRRI AWD` `Bangladesh AgriTech`
+
+---
+
 ### 🏍️ [Passbound Sky — 3D Motorcycle & Wilderness Simulator (v1.4)](https://github.com/skmainuddin745-spec/Passbound-Sky) · [▶️ Live Interactive Demo](https://skmainuddin745-spec.github.io/Passbound-Sky/)
 > *Ride 13 of Earth's most iconic passes — then park anywhere and explore on foot, in water, on snow, and in the sky* — cross-platform Three.js/WebGL2 and offline Android simulator spanning **13 real-world mapped roads (378.1 km)** built from OpenStreetMap vectors, Copernicus WorldDEM-30 elevation tiles, and Sentinel-2 imagery (Rohtang Pass, Khardung La, Pangong Tso, Kalhatti Ghat, Upper Mustang, Stelvio, Furka, Trollstigen, Lake Natron, and 4 Amazon corridors). Features **25 motorcycles** with altitude-dependent engine physics, a 17-point procedural IK rider (walking, swimming, skiing, summit camping, jetpack flight), 100% synthesized Web Audio, biome-accurate wildlife hunts, 9 mechanical breakdowns with 10 interactive workshop repair lessons, 9-language UI, and a hardened offline Android WebView host across **64 custom ES modules**.
 
