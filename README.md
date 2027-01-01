@@ -20,7 +20,7 @@ Currently developing automated pipelines for **transition-state location** in en
 
 ## 🚀 Featured Projects
 
-### 🧬 [AI-Driven Closed-Loop Dyeing System — Bangladesh Textile Industry (v12.8)](https://github.com/skmainuddin745-spec/AI-Closed-Loop-Dyeing-Bangladesh) · [▶️ Live Interactive Demo](https://skmainuddin745-spec.github.io/AI-Closed-Loop-Dyeing-Bangladesh/)
+### 🧬 [Intelligent Dyeing Recipe & Protocol System — Bangladesh Textile Industry (v12.8)](https://github.com/skmainuddin745-spec/AI-Closed-Loop-Dyeing-Bangladesh) · [▶️ Live Interactive Demo](https://skmainuddin745-spec.github.io/AI-Closed-Loop-Dyeing-Bangladesh/)
 > *From factory floor to cryptographically audited closed-loop intelligence* — end-to-end applied ML and forensic SCADA platform (Master™ v12.8) decoding **97,655 / 97,655 binary controller logs** (9.995 GB, 77.88M records, 100% log-for-log verified) and 88,040 production batches (33.27M kg) with monotone-physics GBDT recipe models (< 10% MAPE, beating the P25 human benchmark), a 28-view Trust Centre workbench, pre-registered Champion–Challenger model gating, a 46-step resumable hash-chained audit engine (11/11 cross-checks, 43/43 tests, **80.9/100** across 6 independent scoring rounds), and a 95K-word PLC-AI systematic review.
 
 **Keywords:** `XGBoost` `LightGBM` `SCADA Forensics` `OPC UA` `PLC` `Industrial AI` `Closed-Loop Control` `Hash-Chained Audit` `Bangladesh Textile`
